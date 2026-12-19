@@ -4,7 +4,7 @@
 # Requires: NVIDIA GPU with CUDA 11.8+
 # ==============================================================================
 
-FROM nvidia/cuda:13.3.0-runtime-ubuntu22.04@sha256:aa89ba5b690e634093fee3bec549bf3f42a67a11616fc0541b582dbebd03a5b5
+FROM nvidia/cuda:13.5.1-runtime-ubuntu22.04@sha256:2ee56a7dc53984d2ce0986a41e710fde4d957a22fad9d7779968d032db2d5bb0
 
 # Prevent interactive prompts
 ENV DEBIAN_FRONTEND=noninteractive
